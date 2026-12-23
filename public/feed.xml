@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://coldcansandchords-prog.github.io/rustic-feathers-journal-rss/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 21 Dec 2026 16:00:04 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 16:00:02 GMT</lastBuildDate>
     <item>
       <title>How to Choose Wind Chimes for a Porch, Patio or Garden</title>
       <description>Compare sound, dimensions, materials and mounting before choosing a wind chime.</description>
@@ -111,6 +111,14 @@
       <guid isPermaLink="true">https://rusticfeathersoutdoors.com/blogs/journal/window-bird-feeders-guide</guid>
       <pubDate>Mon, 21 Dec 2026 16:00:04 GMT</pubDate>
       <media:content url="https://rusticfeathersoutdoors.com/cdn/shop/articles/COV-28500_M_lg.jpg?v=1797024664" medium="image" type="image/jpeg" width="650" height="650" />
+    </item>
+    <item>
+      <title>Feeding Mealworms to Birds in Winter: Bluebirds, Wrens and More</title>
+      <description>Mealworms are a protein-rich winter treat that can bring bluebirds and other insect-eaters to your yard. Here is how to offer them the right way.</description>
+      <link>https://rusticfeathersoutdoors.com/blogs/journal/feeding-mealworms-to-birds-in-winter</link>
+      <guid isPermaLink="true">https://rusticfeathersoutdoors.com/blogs/journal/feeding-mealworms-to-birds-in-winter</guid>
+      <pubDate>Wed, 23 Dec 2026 16:00:02 GMT</pubDate>
+      <media:content url="https://rusticfeathersoutdoors.com/cdn/shop/articles/bluebird-mealworm-kit.jpg?v=1797024687" medium="image" type="image/jpeg" width="1600" height="1600" />
     </item>
   </channel>
 </rss>
