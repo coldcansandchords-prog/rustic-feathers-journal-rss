@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://coldcansandchords-prog.github.io/rustic-feathers-journal-rss/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 30 Dec 2026 16:00:02 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 16:00:03 GMT</lastBuildDate>
     <item>
       <title>How to Choose Wind Chimes for a Porch, Patio or Garden</title>
       <description>Compare sound, dimensions, materials and mounting before choosing a wind chime.</description>
@@ -143,6 +143,14 @@
       <guid isPermaLink="true">https://rusticfeathersoutdoors.com/blogs/journal/red-bellied-woodpecker-spotlight</guid>
       <pubDate>Wed, 30 Dec 2026 16:00:02 GMT</pubDate>
       <media:content url="https://rusticfeathersoutdoors.com/cdn/shop/articles/squirrel-defeater-double-suet-cage-feeder-01.jpg?v=1797885218" medium="image" type="image/jpeg" width="600" height="600" />
+    </item>
+    <item>
+      <title>Feeding Birds Before and After a Snowstorm: A Simple Checklist</title>
+      <description>A big snow or a deep freeze is when your feeders matter most. Use this before, during and after checklist to keep birds fed and your feeders working.</description>
+      <link>https://rusticfeathersoutdoors.com/blogs/journal/feeding-birds-before-and-after-a-snowstorm</link>
+      <guid isPermaLink="true">https://rusticfeathersoutdoors.com/blogs/journal/feeding-birds-before-and-after-a-snowstorm</guid>
+      <pubDate>Fri, 01 Jan 2027 16:00:03 GMT</pubDate>
+      <media:content url="https://rusticfeathersoutdoors.com/cdn/shop/articles/green-ground-platform-feeder-01.jpg?v=1797885252" medium="image" type="image/jpeg" width="600" height="600" />
     </item>
   </channel>
 </rss>
